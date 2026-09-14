@@ -172,7 +172,7 @@ def coletar_gemini() -> str:
     print("   1. Abra: https://aistudio.google.com")
     print("   2. Clique em 'Get API key' (canto superior esquerdo)")
     print("   3. Clique em 'Create API key in new project'")
-    print("   4. Copie a key (formato AIza…)")
+    print("   4. Copie a key (começa com AQ. ou AIza…)")
     print()
     return _input_secret("Cole a GEMINI_API_KEY (não vai aparecer enquanto digita): ")
 
