@@ -12,7 +12,7 @@
 > - Métricas de conversão integradas (Cloudflare Web Analytics + UTM)
 > - Clonar pro próximo cliente em 15 minutos via /clonar-lp
 >
-> Setup assume que aluno já passou pelos Setups anteriores e tem domínio básico de Claude Code + Git. Cloudflare exigido por default (free tier basta); modo --local-only disponível pra quem ainda não tem conta.
+> Setup não exige nenhum setup anterior (se o aluno já tem outro setup instalado, aproveita o que estiver válido). Assume domínio básico de Claude Code + Git. Cloudflare exigido por default (free tier basta); modo --local-only disponível pra quem ainda não tem conta.
 >
 > Quando estiver pronto, digite: **INICIAR SETUP SEMANA 9**"
 >
@@ -62,7 +62,7 @@ Execute: `python3 setup/check_prerequisites.py` e em seguida `python3 setup/setu
 
 O script vai:
 - Validar Python 3.9+, git, node (block) e bun (warning se faltar — npm é fallback)
-- Conferir Setup 8 concluído (`phase_completed >= 8`)
+- Criar `~/.operacao-ia/config/config.json` mínimo se não existir (ou reaproveitar o que já está válido; se corrompido, faz backup e recria). Não exige nenhum setup anterior
 - Criar `~/.operacao-ia/{config,scripts,leads,lps}/`
 - Gerar `~/.operacao-ia/config/setup9.env` vazio (vai sendo preenchido pelas próximas etapas)
 

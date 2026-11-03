@@ -5,7 +5,7 @@ Setup oficial da Semana 9 do ZX Control Scale. Pare de entregar template genéri
 ## Pré-requisitos
 
 - **macOS** (Linux/Windows funcionam parcialmente — sem LaunchAgents)
-- **Setup 8 do ZX Control concluído** (`phase_completed >= 8` em `~/.operacao-ia/config/config.json`)
+- **Não exige setup anterior** — se você já tem outro setup instalado, ele aproveita o que estiver válido
 - **Python 3.9+** — geralmente já vem com macOS
 - **Claude Code** instalado e configurado
 - **Node 18+** (block) e **bun** (warning — `brew install bun`; se faltar, npm é fallback)
